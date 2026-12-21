@@ -1,0 +1,7 @@
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+(if not, then)
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+
+
+Set-AuthenticodeSignature -FilePath .\1.ps1 -Certificate (Get-ChildItem Cert:\CurrentUser\My -CodeSigningCert)

@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-10-30T20:45:31.956Z",
+    "generatedAt":  "2026-12-21T21:55:02.333Z",
     "models":  [
                    {
                        "id":  "0001-cat",
@@ -122,6 +122,19 @@
                        "id":  "0010-drinkdraw4",
                        "name":  "0010 Drinkdraw4",
                        "url":  "models/0010-drinkdraw4/0010_drinkdraw4.glb",
+                       "rotation":  [
+                                        -90,
+                                        0,
+                                        120
+                                    ],
+                       "tags":  [
+                                    "bottle"
+                                ]
+                   },
+                   {
+                       "id":  "0011-drinkdraw5",
+                       "name":  "0011 Drinkdraw5",
+                       "url":  "models/0011-drinkdraw5/0011-drinkdraw5.glb",
                        "rotation":  [
                                         -90,
                                         0,
