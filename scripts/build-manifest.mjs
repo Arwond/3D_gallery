@@ -63,7 +63,7 @@ async function main() {
     models.push(entry);
   }
 
-  models.sort((a, b) => a.name.localeCompare(b.name));
+  models.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
   await writeFile(
     OUT_FILE,
     JSON.stringify({ generatedAt: new Date().toISOString(), models }, null, 2) + '\n'

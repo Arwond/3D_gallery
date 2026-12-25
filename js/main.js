@@ -628,6 +628,7 @@ async function init() {
     if (!res.ok) throw new Error('models.json ' + res.status);
     const manifest = await res.json();
     models = Array.isArray(manifest.models) ? manifest.models : [];
+    models.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
     manifestStamp = manifest.generatedAt || '';
     if (!models.length) {
       showGalleryMessage('No models yet. Add .glb files and run scaffold.ps1.');
