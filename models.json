@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-21T21:55:02.333Z",
+    "generatedAt":  "2026-12-25T19:52:48.894Z",
     "models":  [
                    {
                        "id":  "0001-cat",
@@ -135,6 +135,32 @@
                        "id":  "0011-drinkdraw5",
                        "name":  "0011 Drinkdraw5",
                        "url":  "models/0011-drinkdraw5/0011-drinkdraw5.glb",
+                       "rotation":  [
+                                        -90,
+                                        0,
+                                        120
+                                    ],
+                       "tags":  [
+                                    "bottle"
+                                ]
+                   },
+                   {
+                       "id":  "0012-allikavesi",
+                       "name":  "0012 Allikavesi",
+                       "url":  "models/0012-allikavesi/0012-allikavesi.glb",
+                       "rotation":  [
+                                        -90,
+                                        0,
+                                        120
+                                    ],
+                       "tags":  [
+                                    "bottle"
+                                ]
+                   },
+                   {
+                       "id":  "0013-tymbarkcherry",
+                       "name":  "0013 TymbarkCherry",
+                       "url":  "models/0013-tymbarkcherry/0013-tymbarkcherry.glb",
                        "rotation":  [
                                         -90,
                                         0,
